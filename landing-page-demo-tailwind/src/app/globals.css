@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Anek+Latin:wght@100..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Varela+Round&display=swap');
+@import "tailwindcss";
+@theme {
+  /* This maps to the utility class: .font-sans */
+  --font-sans: "Inter", sans-serif;
+
+  /* This maps to a custom utility class: .font-anek */
+  --font-anek: "Anek Latin", sans-serif;
+
+  /* This maps to a custom utility class: .font-varela */
+  --font-varela: "Varela Round", sans-serif;
+}
